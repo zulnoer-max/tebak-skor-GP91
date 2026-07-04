@@ -7,7 +7,7 @@ import pandas as pd
 # ==========================================
 DAFTAR_PESERTA = [
     "Adi",
-    "Abdurrafiq"
+    "Abdurrafiq",
     "Afghan",
     "Alfrino",
     "Andre",
